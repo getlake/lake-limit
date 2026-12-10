@@ -1,0 +1,42 @@
+lake-limit: Claude weekly limit estimate
+========================================
+Window   Mon 7 Dec 09:00 (last reset) to now [UTC]
+Counting input + output + cache-write tokens (cache reads excluded)
+Reading  9 file(s), 110 messages in window (30 repeated lines merged, 6 unreadable skipped)
+
+Used          7.5M tokens (60% of your weekly limit, as you entered it)
+Inferred cap  ≈12.5M tokens per week  (= used / 60%)
+
+Projected 100%  Sun 13 Dec 09:43, about 2.9 days from now, 23 h BEFORE your reset on Mon 14 Dec 09:00.
+Pace used       Last 24 hours (constant rate)
+
+Pace scenarios
+  Pace                  Tokens/hour  Projected 100%                Week ends at
+  Average since reset   100k         Sat 12 Dec 14:00              ≈134%
+  Last 72 hours         102k         Sat 12 Dec 12:52              ≈136%
+  Last 24 hours         72k          Sun 13 Dec 09:43              ≈113%
+
+Top 5 by model
+  claude-opus-4-5       4.1M    55%  ≈33% of cap
+  claude-sonnet-4-5     3.3M    44%  ≈27% of cap
+  claude-haiku-4-5       55k   0.7%  ≈0.4% of cap
+
+Top 5 by project
+  acme/shop-api      5.3M    71%  ≈43% of cap
+  acme/web-app       1.9M    25%  ≈15% of cap
+  demo/notes-cli     297k   4.0%  ≈2.4% of cap
+
+Top 5 by subagent
+  Main thread (no subagent)     7.0M    93%  ≈56% of cap
+  code-reviewer                 267k   3.6%  ≈2.1% of cap
+  Explore                       267k   3.6%  ≈2.1% of cap
+
+Biggest sessions
+  sess01-0 acme/shop-api                   2.8M    37%  ≈22% of cap
+  sess00-0 acme/shop-api                   2.6M    34%  ≈21% of cap  (10% subagents)
+  sess10-0 acme/web-app                    986k    13%  ≈7.9% of cap  (27% subagents)
+  sess11-0 acme/web-app                    874k    12%  ≈7.0% of cap
+  sess21-0 demo/notes-cli                  149k   2.0%  ≈1.2% of cap
+
+Estimate only. One machine only. Anthropic does not publish the weekly limit; Settings > Usage is the real meter.
+Web version + alerts waitlist: https://getlake.dev/weekly-limit/?utm_source=npm&utm_medium=cli&utm_campaign=wl1

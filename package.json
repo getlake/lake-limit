@@ -1,0 +1,16 @@
+{
+  "name": "lake-limit",
+  "version": "0.1.0",
+  "description": "Estimate when you will hit your Claude weekly limit, from your local Claude Code logs. Offline, zero dependencies.",
+  "bin": { "lake-limit": "bin/lake-limit.js" },
+  "main": "lib/core.js",
+  "files": ["bin", "lib", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/*.test.js", "example": "node scripts/make-example.js" },
+  "engines": { "node": ">=18" },
+  "keywords": ["claude", "claude-code", "usage", "weekly-limit", "rate-limit", "cli", "tokens"],
+  "author": "Lake (getlake)",
+  "license": "MIT",
+  "homepage": "https://getlake.dev/weekly-limit/?utm_source=npm&utm_medium=cli&utm_campaign=wl1",
+  "repository": { "type": "git", "url": "git+https://github.com/getlake/lake-limit.git" },
+  "bugs": { "url": "https://github.com/getlake/lake-limit/issues" }
+}
